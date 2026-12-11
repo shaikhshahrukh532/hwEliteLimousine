@@ -1,0 +1,440 @@
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    margin: 0;
+    background: #210006;
+    color: #f8e3a2;
+    font-family: Arial, sans-serif
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+.top img {
+    width: 100%;
+    height: auto;
+    display: block
+}
+
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: #100001;
+    border-bottom: 1px solid #b38a32;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding: 12px;
+    flex-wrap: wrap
+}
+
+.nav a {
+    font-weight: 800;
+    color: #f6d98a;
+    font-size: 15px;
+    letter-spacing: .4px;
+    text-shadow: 0 0 1px #f6d98a
+}
+
+section {
+    padding: 48px 4%;
+    border-bottom: 1px solid #8f6a28
+}
+
+h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 0 0 12px;
+    color: #f6d98a
+}
+
+.sub {
+    text-align: center;
+    color: #eee;
+    margin-bottom: 30px
+}
+
+.badges {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 16px;
+    background: #35000a
+}
+
+.badge {
+    border: 1px solid #c59a3a;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 700;
+    color: #f8e3a2
+}
+
+.grid12 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    max-width: 1200px;
+    margin: auto
+}
+
+.service {
+    border: 1px solid #936d2b;
+    border-radius: 12px;
+    padding: 22px;
+    text-align: center;
+    background: linear-gradient(145deg, #3a000b, #190003);
+    min-height: 150px
+}
+
+.icon {
+    font-size: 20px;
+    color: #d6a83e;
+    margin-bottom: 8px
+}
+
+.service h3 {
+    margin: 5px 0;
+    font-size: 17px
+}
+
+.service p {
+    color: #ddd;
+    font-size: 14px
+}
+
+.vehicles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    max-width: 1450px;
+    margin: auto
+}
+
+.vehicle {
+    border: 1px solid #a47a2c;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #100001;
+    text-align: center
+}
+
+.vehicle img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    display: block;
+    filter: brightness(1.12) contrast(1.05)
+}
+
+.vehicle div {
+    padding: 15px;
+    font: 700 22px Georgia, serif;
+    color: #f7d987
+}
+
+.activities {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    max-width: 1250px;
+    margin: auto
+}
+
+.activity {
+    border: 1px solid #a47a2c;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #160004;
+    text-align: center
+}
+
+.activity img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block
+}
+
+.activity div {
+    padding: 9px
+}
+
+.activity b {
+    display: block;
+    font-family: Georgia, serif;
+    color: #f8d989;
+    font-size: 15px
+}
+
+.activity small {
+    display: block;
+    color: #ddd;
+    margin-top: 5px;
+    font-size: 11px
+}
+
+.guests {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    max-width: 1100px;
+    margin: auto
+}
+
+.guest {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border: 1px solid #a47a2c;
+    border-radius: 10px
+}
+
+.two {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px
+}
+
+.info {
+    border: 1px solid #a47a2c;
+    border-radius: 12px;
+    padding: 25px;
+    background: #300009
+}
+
+.info h3 {
+    font-family: Georgia, serif;
+    color: #f8d989;
+    font-size: 25px;
+    margin-top: 0
+}
+
+.info p {
+    color: #eee;
+    line-height: 1.55
+}
+
+form {
+    max-width: 800px;
+    margin: auto;
+    display: grid;
+    gap: 12px
+}
+
+input,
+select,
+textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+    padding: 13px;
+    border-radius: 7px;
+    border: 1px solid #a47a2c;
+    background: #120002;
+    color: #fff
+}
+
+/* Keep enquiry controls consistent across Safari, Chrome and mobile browsers. */
+#enquiryForm > input,
+#enquiryForm > select {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    height: 54px;
+    min-height: 54px;
+    box-sizing: border-box;
+    padding: 0 16px;
+    border: 1px solid #a47a2c;
+    border-radius: 9px;
+    background-color: #120002;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: normal;
+}
+
+/* Safari applies a compact native appearance to select elements unless reset. */
+#enquiryForm > select {
+    -webkit-appearance: none;
+    appearance: none;
+    display: block;
+    cursor: pointer;
+    padding-right: 46px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%23f8d989' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 16px 16px;
+}
+
+#enquiryForm > select option {
+    background: #210006;
+    color: #fff;
+}
+
+#enquiryForm > textarea {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 20px;
+    border: 0;
+    border-radius: 8px;
+    background: #d6aa3e;
+    color: #180003;
+    font-weight: 800;
+    font-size: 16px
+}
+
+.reviews {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    max-width: 1100px;
+    margin: auto
+}
+
+.review {
+    padding: 24px;
+    border: 1px solid #a47a2c;
+    border-radius: 12px;
+    background: #300009;
+    color: #eee
+}
+
+.stars {
+    color: #f6cf55;
+    font-size: 20px
+}
+
+footer {
+    padding: 45px 20px;
+    text-align: center;
+    background: #100001;
+    color: #eee
+}
+
+@media(max-width:900px) {
+    .grid12 {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .activities {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .vehicles {
+        grid-template-columns: 1fr
+    }
+
+    .guests {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .two {
+        grid-template-columns: 1fr
+    }
+
+    .reviews {
+        grid-template-columns: 1fr
+    }
+
+    h2 {
+        font-size: 32px
+    }
+
+    .vehicle img {
+        height: 250px
+    }
+}
+
+@media(max-width:520px) {
+    .nav {
+        gap: 12px
+    }
+
+    .nav a {
+        font-size: 12px
+    }
+
+    .grid12,
+    .activities,
+    .guests {
+        grid-template-columns: 1fr
+    }
+
+    .guest {
+        height: 300px
+    }
+}
+
+.language-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #f6d98a;
+    font-size: 13px;
+    font-weight: 700;
+}
+.language-control select {
+    width: 155px;
+    max-width: 155px;
+    height: 36px;
+    box-sizing: border-box;
+    padding: 0 32px 0 10px;
+    border: 1px solid #c59a3a;
+    border-radius: 6px;
+    background-color: #210006;
+    color: #f8e3a2;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    -webkit-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%23f8d989' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 9px center;
+    background-size: 14px 14px;
+    cursor: pointer;
+}
+.language-control select:focus-visible {
+    outline: 2px solid #f6d98a;
+    outline-offset: 2px;
+}
+.language-control select option {
+    background-color: #210006;
+    color: #f8e3a2;
+}
+@media (max-width: 600px) {
+    .language-control { width: 100%; justify-content: center; }
+}
+.activity img {
+    object-fit: cover
+}
+#service:invalid {
+    color: #757575;
+}
+#service option {
+    color: #212121;
+}

@@ -1,0 +1,84 @@
+{
+    "validatePhone": {
+        "en": "Enter a valid phone number (7–15 digits), or leave it blank.",
+        "zh": "请输入有效的电话号码（7–15位数字），或留空。",
+        "ms": "Masukkan nombor telefon yang sah (7–15 digit), atau biarkan kosong.",
+        "hi": "कृपया मान्य फ़ोन नंबर (7–15 अंक) दर्ज करें या खाली छोड़ें।"
+    },
+    "validatePax": {
+        "en": "Enter a whole number of passengers between 1 and 1000, or leave it blank.",
+        "zh": "请输入1至1000之间的乘客人数，或留空。",
+        "ms": "Masukkan bilangan penumpang bulat antara 1 hingga 1000, atau biarkan kosong.",
+        "hi": "कृपया 1 से 1000 के बीच यात्रियों की पूर्ण संख्या दर्ज करें या खाली छोड़ें।"
+    },
+    "sendWA": {
+        "en": {
+            "name": "Please enter your name.",
+            "dateRequired": "Please select a date.",
+            "timeRequired": "Please select a time.",
+            "serviceRequired": "Please select a service.",
+            "future": "Please select a future date and time.",
+            "greeting": "Hello H&W ELITE LIMOUSINE, I would like to make an enquiry.",
+            "nameLabel": "Name",
+            "dateLabel": "Date",
+            "timeLabel": "Time",
+            "phoneLabel": "Phone Number",
+            "paxLabel": "PAX",
+            "serviceLabel": "Service Required",
+            "notesLabel": "Additional Notes",
+            "missing": "Not provided",
+            "none": "None"
+        },
+        "zh": {
+            "name": "请输入您的姓名。",
+            "dateRequired": "请选择日期。",
+            "timeRequired": "请选择时间。",
+            "serviceRequired": "请选择服务。",
+            "future": "请选择未来的日期和时间。",
+            "greeting": "您好，H&W ELITE LIMOUSINE，我想咨询服务。",
+            "nameLabel": "姓名",
+            "dateLabel": "日期",
+            "timeLabel": "时间",
+            "phoneLabel": "电话号码",
+            "paxLabel": "乘客人数",
+            "serviceLabel": "所需服务",
+            "notesLabel": "其他备注",
+            "missing": "未提供",
+            "none": "无"
+        },
+        "ms": {
+            "name": "Sila masukkan nama anda.",
+            "dateRequired": "Sila pilih tarikh.",
+            "timeRequired": "Sila pilih masa.",
+            "serviceRequired": "Sila pilih perkhidmatan.",
+            "future": "Sila pilih tarikh dan masa pada masa hadapan.",
+            "greeting": "Helo H&W ELITE LIMOUSINE, saya ingin membuat pertanyaan.",
+            "nameLabel": "Nama",
+            "dateLabel": "Tarikh",
+            "timeLabel": "Masa",
+            "phoneLabel": "Nombor Telefon",
+            "paxLabel": "Bilangan Penumpang",
+            "serviceLabel": "Perkhidmatan Diperlukan",
+            "notesLabel": "Catatan Tambahan",
+            "missing": "Tidak diberikan",
+            "none": "Tiada"
+        },
+        "hi": {
+            "name": "कृपया अपना नाम दर्ज करें।",
+            "dateRequired": "कृपया तारीख चुनें।",
+            "timeRequired": "कृपया समय चुनें।",
+            "serviceRequired": "कृपया सेवा चुनें।",
+            "future": "कृपया भविष्य की तारीख और समय चुनें।",
+            "greeting": "नमस्ते H&W ELITE LIMOUSINE, मैं पूछताछ करना चाहता/चाहती हूँ।",
+            "nameLabel": "नाम",
+            "dateLabel": "तारीख",
+            "timeLabel": "समय",
+            "phoneLabel": "फ़ोन नंबर",
+            "paxLabel": "यात्रियों की संख्या",
+            "serviceLabel": "आवश्यक सेवा",
+            "notesLabel": "अतिरिक्त जानकारी",
+            "missing": "नहीं दिया गया",
+            "none": "कोई नहीं"
+        }
+    }
+}
