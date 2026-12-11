@@ -438,3 +438,26 @@ footer {
 #service option {
     color: #212121;
 }
+/* Keep month and year on the same line */
+.flatpickr-current-month {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    white-space: nowrap;
+    width: 100%;
+    left: 0;
+    padding: 0;
+}
+
+.flatpickr-current-month .flatpickr-monthDropdown-months {
+    display: inline-block;
+    width: auto;
+}
+
+.flatpickr-current-month input.cur-year {
+    display: inline-block;
+    width: 60px;
+    margin: 0;
+    vertical-align: middle;
+}
